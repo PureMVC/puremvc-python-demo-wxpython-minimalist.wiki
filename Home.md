@@ -1,0 +1,1 @@
+Welcome to the puremvc-python-demo-minimalist wiki!
