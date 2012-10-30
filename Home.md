@@ -9,7 +9,7 @@ when you hit the ENTER key in the GUI.
 * [Discussion](http://forums.puremvc.org/index.php)
 
 ## Screenshot
-![PureMVC Python Minimalist Demo](PureMVC-Shot-Python-Minimalist.gif)
+![PureMVC Python Minimalist Demo](PureMVC-Shot-Python-Minimalist.png)
 
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-wxpython-minimalist/blob/master/VERSION)
