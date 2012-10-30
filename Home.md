@@ -8,9 +8,6 @@ when you hit the ENTER key in the GUI.
 * [Andy Bulka Explains the Demo](http://www.andypatterns.com/index.php/blog/puremvc_minimal_wxpython/)
 * [Discussion](http://forums.puremvc.org/index.php)
 
-## Screenshot
-![PureMVC Python Demo: Blog](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Python-Blog.png)
-
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-minimalist/blob/master/VERSION)
 
