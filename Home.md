@@ -16,7 +16,7 @@ Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-wxpyth
 
 ## Platforms / Technologies
 * [wxPython](http://en.wikipedia.org/wiki/wxPython)
-* [Python](http://en.wikipedia.org/wiki/Python_(programming_language\))
+* [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
 
 ## License
 * PureMVC Python / wxPython Demo - Minimalist - Copyright © 2009 Andy Bulka
